@@ -1,0 +1,7 @@
+# Tests use their own database, recreated on every run.
+spring:
+  datasource:
+    url: jdbc:sqlite:target/test.db
+  jpa:
+    hibernate:
+      ddl-auto: create

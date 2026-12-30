@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: spring-boot-jwt-guard
+  datasource:
+    url: jdbc:sqlite:spring-boot-jwt-guard.db
+    hikari:
+      # SQLite allows only one write connection at a time.
+      maximum-pool-size: 1
+  jpa:
+    database-platform: org.hibernate.community.dialect.SQLiteDialect
+    open-in-view: false
+    hibernate:
+      # Convenient for learning. Real projects should use Flyway or Liquibase.
+      ddl-auto: update
+
+app:
+  jwt:
+    # Base64-encoded HS256 key, at least 32 bytes after decoding.
+    # The default is for learning only. Real projects must set the JWT_SECRET environment variable.
+    secret: ${JWT_SECRET:ZGV2LW9ubHktc2VjcmV0LWRvLW5vdC11c2UtaW4tcHJvZHVjdGlvbg==}
+    expiration: 15m

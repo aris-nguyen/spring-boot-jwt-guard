@@ -1,0 +1,42 @@
+# Build
+target/
+*.class
+*.log
+hs_err_pid*
+
+# SQLite database created at runtime
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Secrets and machine-specific config
+.env
+.env.*
+!.env.example
+application-local.yml
+*.pem
+*.key
+*.p12
+*.jks
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+.factorypath
+.sts4-cache/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Node (not part of this Java project)
+node_modules/
+package.json
+pnpm-lock.yaml
